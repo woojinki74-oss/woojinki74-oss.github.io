@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>살림픽 · 오늘의 특가 모음</title>
-<meta name="description" content="영상에서 소개한 오늘의 특가 10종을 한 페이지에 모았습니다. 망고 26년형 필터없는 직수비데 MB-1704SC(109,900원 · 쿠폰 시 99,900원)와 창문 결로·곰팡이 TOP 3(단열필름·대용량 제습제·바르는 곰팡이 제거제), 방풍비닐·문풍지·텀블러·어드벤트 캘린더·보온도시락·빨래건조대 구매 링크를 바로 확인하세요.">
+<title>살림픽 · 오늘의 특가 모음 (번호표 1~11번)</title>
+<meta name="description" content="영상에서 안내한 번호 그대로 찾는 오늘의 특가 11종. 1번 런치버스 보온도시락부터 11번 아이엘금고 iLS-3525 가정용금고까지, 번호표를 누르면 바로 이동합니다. 망고 직수비데 109,900원·오라플 빨래건조대 49,900원·결로·곰팡이 TOP 3·방풍비닐·문풍지·텀블러 구매 링크를 한 페이지에.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233FA45F'/%3E%3Cpath d='M46 18c0 14-8 24-22 24-2 0-4-.3-6-.9C18.9 30 27 20 46 18Z' fill='%23EAF7EC'/%3E%3Cpath d='M20 46c4-9 10-15 18-19' stroke='%23EAF7EC' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
@@ -17,8 +17,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta property="og:type" content="website">
-<meta property="og:title" content="살림픽 · 오늘의 특가 모음">
-<meta property="og:description" content="오늘 소개한 생활 특가 10종 — 망고 직수비데 MB-1704SC 109,900원 · 창문 건조대 49,900원 · 단열필름 33,120원 · 제습제 24개 20,900원 · 곰팡이 제거제 11,900원 · 방풍비닐 14,800원 · 문풍지 5,900원 · 텀블러 1.2L 33,800원 · 어드벤트 캘린더 26,900원 · 보온도시락 21,750원">
+<meta property="og:title" content="살림픽 · 오늘의 특가 모음 (번호표 1~11번)">
+<meta property="og:description" content="영상에서 말한 번호 그대로 — 11번 아이엘금고 129,000원 · 10번 망고 직수비데 109,900원 · 9번 오라플 빨래건조대 49,900원 · 6~8번 결로·곰팡이 TOP 3 · 5번 문풍지 · 4번 방풍비닐 · 3번 텀블러 · 2번 어드벤트 캘린더 · 1번 보온도시락">
 <meta name="twitter:card" content="summary">
 <style>
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
@@ -39,6 +39,8 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{
   font-family:var(--fp);color:var(--ink);
   background:
@@ -65,6 +67,29 @@ a{color:var(--green-d);text-decoration:none}
 .hero p{margin:8px 0 0;font-size:13.5px;line-height:1.6;color:var(--ink2)}
 .hero .meta{margin-top:11px;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#8A8271;background:rgba(255,255,255,.7);border:1px dashed var(--line);border-radius:8px;padding:5px 9px}
 
+/* ---------- number jump bar ---------- */
+.jump{
+  position:sticky;top:0;z-index:30;
+  margin:14px -16px 0;padding:8px 16px 7px;
+  background:rgba(252,247,236,.95);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1.5px solid var(--line);
+}
+.jump .jrow{display:flex;align-items:center;gap:6px}
+.jump .jlab{flex:none;font-size:10.5px;font-weight:800;color:#8A8271;letter-spacing:-.2px;padding-right:1px}
+.jump .jscroll{display:flex;gap:6px;overflow-x:auto;padding:1px 0 2px;scrollbar-width:none;-ms-overflow-style:none}
+.jump .jscroll::-webkit-scrollbar{display:none}
+.jchip{
+  flex:none;min-width:46px;text-align:center;
+  font-size:13px;font-weight:800;letter-spacing:-.4px;
+  color:#3A4339;background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:7px 9px;line-height:1.1;
+  font-variant-numeric:tabular-nums;
+  transition:transform .1s ease, background .1s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.jchip:active{transform:scale(.95);background:var(--green-l);border-color:#BFE2C8;color:var(--green-d)}
+
 /* ---------- disclosure (top) ---------- */
 .ad-note{
   display:flex;gap:8px;align-items:flex-start;
@@ -78,30 +103,47 @@ a{color:var(--green-d);text-decoration:none}
 /* ---------- section label ---------- */
 .sechead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:20px 2px 10px}
 .sechead h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.4px;color:#3A4339}
-.sechead .cnt{font-size:11.5px;font-weight:700;color:var(--ink3)}
+.sechead .cnt{flex:none;font-size:11.5px;font-weight:700;color:var(--ink3)}
 
 /* ---------- card ---------- */
 .card{
   background:var(--card);border:1.5px solid var(--line);border-radius:22px;
   box-shadow:var(--sh);overflow:hidden;margin-bottom:16px;
+  scroll-margin-top:64px;
 }
 .thumb{position:relative;display:block;aspect-ratio:4/3;background:#fff;overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* permanent number badge */
+.pnum{
+  position:absolute;top:10px;left:10px;z-index:2;
+  display:inline-flex;align-items:baseline;gap:1px;
+  background:linear-gradient(145deg,#2F8049,#1B5231);color:#fff;
+  border:2.5px solid #fff;border-radius:15px;padding:5px 12px 7px;
+  box-shadow:0 8px 18px rgba(17,62,36,.34);
+  line-height:1;letter-spacing:-1px;
+}
+.pnum b{font-size:27px;font-weight:900;font-variant-numeric:tabular-nums}
+.pnum i{font-style:normal;font-size:12.5px;font-weight:800;margin-left:2px}
+
 .badge{
-  position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:5px;
+  position:absolute;top:14px;right:12px;display:inline-flex;align-items:center;gap:4px;
   background:linear-gradient(140deg,#F0603F,#D8402A);color:#fff;border-radius:10px;
-  padding:6px 10px;font-size:12px;font-weight:800;letter-spacing:-.2px;
+  padding:5px 9px;font-size:11.5px;font-weight:800;letter-spacing:-.2px;
   box-shadow:0 6px 14px rgba(200,60,30,.26);
 }
 .badge.alt{background:linear-gradient(140deg,#3C8FBF,#276B93);box-shadow:0 6px 14px rgba(39,107,147,.26)}
-.rank{
-  position:absolute;top:12px;right:12px;width:26px;height:26px;border-radius:50%;
-  display:grid;place-items:center;background:rgba(255,255,255,.95);color:#5A6355;
-  font-size:12px;font-weight:800;border:1.5px solid rgba(255,255,255,.9);box-shadow:var(--sh2)
-}
+
 .body{padding:15px 16px 17px}
 .kicker{margin:0 0 5px;font-size:11.5px;font-weight:800;color:var(--green-d);letter-spacing:-.1px}
 .pname{margin:0;font-size:17px;line-height:1.4;font-weight:800;letter-spacing:-.5px;color:#2C342C}
+.pname .tn{
+  display:inline-block;vertical-align:2px;margin-right:6px;
+  font-size:12.5px;font-weight:800;letter-spacing:0;
+  color:#fff;background:linear-gradient(140deg,#46AF66,#2C7C46);
+  border-radius:8px;padding:3px 7px;
+  font-variant-numeric:tabular-nums;
+}
 .pname small{display:block;margin-top:4px;font-size:12px;font-weight:600;color:var(--ink3);letter-spacing:0}
 .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin:11px 0 0}
 .price .off{font-size:21px;font-weight:800;color:var(--warm);letter-spacing:-.6px}
@@ -133,6 +175,7 @@ a{color:var(--green-d);text-decoration:none}
 .cta.price2{display:flex;flex-direction:column;gap:1px;line-height:1.2}
 .cta .pl{font-size:10.5px;font-weight:700;opacity:.9}
 .under{display:block;margin-top:9px;text-align:center;font-size:11px;color:var(--ink3);font-weight:600;line-height:1.5}
+.toplink{display:block;margin-top:8px;text-align:center;font-size:11px;font-weight:700;color:#9C9483}
 
 /* ---------- notes ---------- */
 .notice{
@@ -141,6 +184,7 @@ a{color:var(--green-d);text-decoration:none}
 }
 .notice strong{display:block;font-size:12px;font-weight:800;color:#4E5648;margin-bottom:6px}
 .notice p{margin:0;font-size:11.8px;line-height:1.7;color:var(--ink2)}
+.notice p + p{margin-top:8px}
 
 /* ---------- footer ---------- */
 footer{margin-top:16px;padding:0 2px;text-align:center}
@@ -154,6 +198,9 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   .cta{font-size:15px}
   .btns.two .cta{font-size:13.5px}
   .price .now{font-size:20px}
+  .pnum b{font-size:24px}
+  .pnum{padding:5px 10px 6px}
+  .jchip{min-width:42px;font-size:12.5px}
 }
 </style>
 </head>
@@ -168,9 +215,29 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
       <span>살림픽</span>
     </div>
     <h1>오늘의 <em>특가</em> 모음</h1>
-    <p>영상에서 보고 오셨다면, 아래 상품만 눌러 주세요.<br>오늘 소개한 생활 특가 10종을 한 페이지에 모았습니다.</p>
-    <div class="meta">2026. 11. 29 기준 · 매일 업데이트</div>
+    <p>영상에서 <b>“프로필 링크 ○번”</b> 하고 말한 번호 그대로예요.<br>위 번호표를 누르면 그 상품으로 바로 내려갑니다.</p>
+    <div class="meta">2026. 11. 29 기준 · 총 11종 · 매일 업데이트</div>
   </header>
+
+  <!-- ===== 번호 점프 바 ===== -->
+  <nav class="jump" aria-label="상품 번호 바로가기">
+    <div class="jrow">
+      <span class="jlab" aria-hidden="true">번호</span>
+      <div class="jscroll">
+        <a class="jchip" href="#p1">1번</a>
+        <a class="jchip" href="#p2">2번</a>
+        <a class="jchip" href="#p3">3번</a>
+        <a class="jchip" href="#p4">4번</a>
+        <a class="jchip" href="#p5">5번</a>
+        <a class="jchip" href="#p6">6번</a>
+        <a class="jchip" href="#p7">7번</a>
+        <a class="jchip" href="#p8">8번</a>
+        <a class="jchip" href="#p9">9번</a>
+        <a class="jchip" href="#p10">10번</a>
+        <a class="jchip" href="#p11">11번</a>
+      </div>
+    </div>
+  </nav>
 
   <div class="ad-note">
     <span class="tag">광고</span>
@@ -178,21 +245,67 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </div>
 
   <div class="sechead">
-    <h2>겨울 욕실 · 새 특가</h2>
-    <span class="cnt">1개 상품</span>
+    <h2>오늘 새로 올라온 특가</h2>
+    <span class="cnt">2개 · 10번·11번</span>
   </div>
 
-  <!-- ===== NEW. 망고 26년형 필터없는 직수비데 MB-1704SC ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/58q29gJa" target="_blank" rel="noopener noreferrer sponsored" aria-label="망고 26년형 필터없는 직수비데 MB-1704SC 네이버에서 보기">
+  <!-- ===== 11. 아이엘금고 가정용금고 미니 금고 iLS-3525 ===== -->
+  <article class="card" id="p11">
+    <a class="thumb" href="https://naver.me/GhwF5AvD" target="_blank" rel="noopener noreferrer sponsored" aria-label="11번 아이엘금고 iLS-3525 가정용금고 네이버에서 보기">
+      <img src="img/vault.jpg" width="1000" height="986" alt="아이엘금고 가정용 미니 금고 iLS-3525 버튼식 블랙" loading="eager" decoding="async">
+      <span class="pnum"><b>11</b><i>번</i></span>
+      <span class="badge">19% 할인</span>
+    </a>
+    <div class="body">
+      <p class="kicker">등기·도장·여권, 아직 서랍에 둘 때</p>
+      <h3 class="pname">
+        <span class="tn">11번</span>아이엘금고 가정용 미니 금고 iLS-3525
+        <small>버튼식 블랙 · 35×25×25cm · 8kg · A4 서류 수납</small>
+      </h3>
+      <div class="price">
+        <span class="off">19%</span>
+        <span class="now">129,000원</span>
+        <span class="was">160,000원</span>
+        <span class="save">무료배송</span>
+      </div>
+      <div class="chips">
+        <span class="chip star">★ 4.65</span>
+        <span class="chip">리뷰 1,221</span>
+        <span class="chip">A4 수납</span>
+        <span class="chip">8kg</span>
+        <span class="chip">4점 이상 92%</span>
+      </div>
+      <ul class="points">
+        <li><b>크기보다 ‘무엇이 서는지’</b>가 중요합니다. 35×25×25cm라 A4(21×29.7cm) 서류를 눕혀 넣을 수 있습니다.</li>
+        <li>3회 오류 시 20초, 6회 오류 시 5분 자동 잠금 — 아이가 번호를 눌러도 바로 열리지 않습니다. 비상용 마스터키가 동봉됩니다.</li>
+        <li>8kg이라 무게만으로는 부족합니다. 함께 오는 <b>앙카볼트로 벽·바닥에 고정</b>하세요.</li>
+        <li><b>내화 기능은 없습니다.</b> 화재 대비가 필요하면 별도 내화 가방을 확인하세요. 지문인식 옵션은 +20,000원(149,000원)입니다.</li>
+        <li>최근 6개월 평점 4.85 · Q&amp;A 234건 · 지금 결제하면 11/30(월) 발송 예정입니다.</li>
+      </ul>
+      <div class="btns two">
+        <a class="cta price2" href="https://naver.me/GhwF5AvD" target="_blank" rel="noopener noreferrer sponsored">
+          <span>네이버 · 아이엘금고</span><span class="pl">129,000원 · 무료배송</span>
+        </a>
+        <a class="cta coupang price2" href="https://link.coupang.com/a/i4As46krCK" target="_blank" rel="noopener noreferrer sponsored">
+          <span>쿠팡 · 같은 모델</span><span class="pl">126,000원 · 무료배송</span>
+        </a>
+      </div>
+      <span class="under">두 링크 모두 같은 모델(iLS-3525)입니다 — 네이버는 버튼식 블랙 129,000원, 쿠팡은 비밀번호인증 블랙 126,000원</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
+    </div>
+  </article>
+
+  <!-- ===== 10. 망고 26년형 필터없는 직수비데 MB-1704SC ===== -->
+  <article class="card" id="p10">
+    <a class="thumb" href="https://naver.me/58q29gJa" target="_blank" rel="noopener noreferrer sponsored" aria-label="10번 망고 26년형 필터없는 직수비데 MB-1704SC 네이버에서 보기">
       <img src="img/bidet.jpg" width="760" height="760" alt="망고 26년형 필터없는 직수비데 MB-1704SC 제품 전면 모습" loading="eager" decoding="async">
+      <span class="pnum"><b>10</b><i>번</i></span>
       <span class="badge">38% 할인</span>
-      <span class="rank">1</span>
     </a>
     <div class="body">
       <p class="kicker">겨울 욕실, 찬물이 닿는 순간이 싫을 때</p>
       <h3 class="pname">
-        망고 26년형 필터없는 직수비데 MB-1704SC
+        <span class="tn">10번</span>망고 26년형 필터없는 직수비데 MB-1704SC
         <small>IPX5 완벽방수 · 순간온수 · 온열시트 · 자동 노즐세척 · 국산(경기도)</small>
       </h3>
       <div class="price">
@@ -223,25 +336,26 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">두 링크 모두 같은 모델(MB-1704SC 109,900원)입니다 — 네이버는 쿠폰 2종을 받으면 99,900원</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
   <div class="sechead">
     <h2>겨울 창문 빨래 · 새 특가</h2>
-    <span class="cnt">1개 상품</span>
+    <span class="cnt">1개 · 9번</span>
   </div>
 
-  <!-- ===== 1. 오라플 창문 흡착 몬스터 빨래건조대 4단 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/5CCGfCmI" target="_blank" rel="noopener noreferrer sponsored" aria-label="오라플 창문 흡착 4단 빨래건조대 네이버에서 보기">
+  <!-- ===== 9. 오라플 창문 흡착 몬스터 빨래건조대 4단 ===== -->
+  <article class="card" id="p9">
+    <a class="thumb" href="https://naver.me/5CCGfCmI" target="_blank" rel="noopener noreferrer sponsored" aria-label="9번 오라플 창문 흡착 4단 빨래건조대 네이버에서 보기">
       <img src="img/olaple-laundry.jpg" width="760" height="760" alt="오라플 창문 흡착 몬스터 빨래건조대 4단을 창문에 붙여 이불을 널어 둔 모습" loading="eager" decoding="async">
+      <span class="pnum"><b>9</b><i>번</i></span>
       <span class="badge">34% 할인</span>
-      <span class="rank">2</span>
     </a>
     <div class="body">
       <p class="kicker">베란다 문 열기 싫은 겨울</p>
       <h3 class="pname">
-        오라플 창문 흡착 몬스터 빨래건조대
+        <span class="tn">9번</span>오라플 창문 흡착 몬스터 빨래건조대
         <small>4단 · 흡착식 접이식 · 최대하중 35kg · 화이트/블랙</small>
       </h3>
       <div class="price">
@@ -272,107 +386,26 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">브랜드가 다른 상품입니다 — 네이버는 오라플 4단(49,900원), 쿠팡은 월드크린 원터치 흡착 4단(48,000원)입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
   <div class="sechead">
     <h2>겨울 결로 · 곰팡이 TOP 3</h2>
-    <span class="cnt">3개 상품</span>
+    <span class="cnt">3개 · 6~8번</span>
   </div>
 
-  <!-- ===== 1. 와룡물산 창문 단열필름 투명 5m ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/x6JFQsjk" target="_blank" rel="noopener noreferrer sponsored" aria-label="와룡물산 창문 단열필름 네이버에서 보기">
-      <img src="img/condensation-film.jpg" width="760" height="760" alt="와룡물산 창문 단열필름 투명 5m 롤" loading="eager" decoding="async">
-      <span class="badge">10% 할인</span>
-      <span class="rank">3</span>
-    </a>
-    <div class="body">
-      <p class="kicker">창문이 차가워서 물이 맺힐 때</p>
-      <h3 class="pname">
-        와룡물산 창문 단열필름 투명 5m
-        <small>폭 1m × 길이 5m · 투명 · 국산(경기도 고양시)</small>
-      </h3>
-      <div class="price">
-        <span class="off">10%</span>
-        <span class="now">33,120원</span>
-        <span class="was">36,800원</span>
-        <span class="save">무료배송</span>
-      </div>
-      <div class="chips">
-        <span class="chip star">★ 4.65</span>
-        <span class="chip">리뷰 2,596</span>
-        <span class="chip">폭 1m × 5m</span>
-        <span class="chip">투명</span>
-        <span class="chip">4점 이상 93%</span>
-      </div>
-      <ul class="points">
-        <li>유리 표면 온도를 올려 <b>물이 맺히는 원인</b> 쪽을 다루는 제품입니다. 닦는 일을 줄이는 쪽입니다.</li>
-        <li>투명이라 채광과 조망이 그대로 남습니다. 5m면 창 3~4짝 분량입니다.</li>
-        <li>물을 넉넉히 뿌리고 헤라로 밀어 붙이는 방식 — 처음 하시면 30분~1시간 잡으세요. 컷팅 보조밀대가 함께 옵니다.</li>
-        <li>2개 이상 구매 시 수량만큼 2,000원 할인됩니다.</li>
-      </ul>
-      <div class="btns">
-        <a class="cta price2" href="https://naver.me/x6JFQsjk" target="_blank" rel="noopener noreferrer sponsored">
-          <span>네이버에서 보기</span><span class="pl">33,120원 · 무료배송</span>
-        </a>
-      </div>
-      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
-    </div>
-  </article>
-
-  <!-- ===== 2. 생활공작소 대용량 제습제 520ml×24개 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/5Z1Wdfm6" target="_blank" rel="noopener noreferrer sponsored" aria-label="생활공작소 대용량 제습제 네이버에서 보기">
-      <img src="img/condensation-dehumid.jpg" width="760" height="760" alt="생활공작소 대용량 제습제 520ml 24개 구성" loading="lazy" decoding="async">
-      <span class="badge">46% 할인</span>
-      <span class="rank">4</span>
-    </a>
-    <div class="body">
-      <p class="kicker">환기가 어려운 곳의 습도</p>
-      <h3 class="pname">
-        생활공작소 대용량 제습제
-        <small>520ml × 24개 · 용기형 · 염화칼슘</small>
-      </h3>
-      <div class="price">
-        <span class="off">46%</span>
-        <span class="now">20,900원</span>
-        <span class="was">39,000원</span>
-        <span class="save">개당 871원</span>
-      </div>
-      <div class="chips">
-        <span class="chip star">★ 4.84</span>
-        <span class="chip">리뷰 97,515</span>
-        <span class="chip">520ml × 24개</span>
-        <span class="chip">4점 이상 98%</span>
-        <span class="chip">전기 불필요</span>
-      </div>
-      <ul class="points">
-        <li>전기·설치 없이 <b>놓기만 하는</b> 용기형 제습제입니다. 창틀 옆·드레스룸·신발장에 나눠 두기 좋습니다.</li>
-        <li>24개라 개당 871원 — 부담 없이 여러 곳에 배치할 수 있습니다.</li>
-        <li>물이 차오르는 게 눈에 보여 교체 시기를 알 수 있습니다. 좁은 서랍에는 용기가 커서 들어가지 않습니다.</li>
-        <li>배송비 3,000원이 따로 붙습니다 — 40,000원 이상이면 무료입니다.</li>
-      </ul>
-      <div class="btns">
-        <a class="cta price2" href="https://naver.me/5Z1Wdfm6" target="_blank" rel="noopener noreferrer sponsored">
-          <span>네이버에서 보기</span><span class="pl">20,900원 · 배송비 3,000원 별도</span>
-        </a>
-      </div>
-      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
-    </div>
-  </article>
-
-  <!-- ===== 3. 청정세상 바르는 곰팡이 제거제 500g ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/5CCGDUhj" target="_blank" rel="noopener noreferrer sponsored" aria-label="청정세상 바르는 곰팡이 제거제 네이버에서 보기">
+  <!-- ===== 8. 청정세상 바르는 곰팡이 제거제 500g ===== -->
+  <article class="card" id="p8">
+    <a class="thumb" href="https://naver.me/5CCGDUhj" target="_blank" rel="noopener noreferrer sponsored" aria-label="8번 청정세상 바르는 곰팡이 제거제 네이버에서 보기">
       <img src="img/condensation-mold.jpg" width="760" height="760" alt="청정세상 바르는 곰팡이 제거제 500g과 붓" loading="lazy" decoding="async">
+      <span class="pnum"><b>8</b><i>번</i></span>
       <span class="badge">23% 할인</span>
-      <span class="rank">5</span>
     </a>
     <div class="body">
       <p class="kicker">이미 올라온 곰팡이</p>
       <h3 class="pname">
-        청정세상 바르는 곰팡이 제거제
+        <span class="tn">8번</span>청정세상 바르는 곰팡이 제거제
         <small>젤형 500g · 붓·소분컵 동봉 · 국산(경기도 양주시)</small>
       </h3>
       <div class="price">
@@ -400,25 +433,149 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
+    </div>
+  </article>
+
+  <!-- ===== 7. 생활공작소 대용량 제습제 520ml×24개 ===== -->
+  <article class="card" id="p7">
+    <a class="thumb" href="https://naver.me/5Z1Wdfm6" target="_blank" rel="noopener noreferrer sponsored" aria-label="7번 생활공작소 대용량 제습제 네이버에서 보기">
+      <img src="img/condensation-dehumid.jpg" width="760" height="760" alt="생활공작소 대용량 제습제 520ml 24개 구성" loading="lazy" decoding="async">
+      <span class="pnum"><b>7</b><i>번</i></span>
+      <span class="badge">46% 할인</span>
+    </a>
+    <div class="body">
+      <p class="kicker">환기가 어려운 곳의 습도</p>
+      <h3 class="pname">
+        <span class="tn">7번</span>생활공작소 대용량 제습제
+        <small>520ml × 24개 · 용기형 · 염화칼슘</small>
+      </h3>
+      <div class="price">
+        <span class="off">46%</span>
+        <span class="now">20,900원</span>
+        <span class="was">39,000원</span>
+        <span class="save">개당 871원</span>
+      </div>
+      <div class="chips">
+        <span class="chip star">★ 4.84</span>
+        <span class="chip">리뷰 97,515</span>
+        <span class="chip">520ml × 24개</span>
+        <span class="chip">4점 이상 98%</span>
+        <span class="chip">전기 불필요</span>
+      </div>
+      <ul class="points">
+        <li>전기·설치 없이 <b>놓기만 하는</b> 용기형 제습제입니다. 창틀 옆·드레스룸·신발장에 나눠 두기 좋습니다.</li>
+        <li>24개라 개당 871원 — 부담 없이 여러 곳에 배치할 수 있습니다.</li>
+        <li>물이 차오르는 게 눈에 보여 교체 시기를 알 수 있습니다. 좁은 서랍에는 용기가 커서 들어가지 않습니다.</li>
+        <li>배송비 3,000원이 따로 붙습니다 — 40,000원 이상이면 무료입니다.</li>
+      </ul>
+      <div class="btns">
+        <a class="cta price2" href="https://naver.me/5Z1Wdfm6" target="_blank" rel="noopener noreferrer sponsored">
+          <span>네이버에서 보기</span><span class="pl">20,900원 · 배송비 3,000원 별도</span>
+        </a>
+      </div>
+      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
+    </div>
+  </article>
+
+  <!-- ===== 6. 와룡물산 창문 단열필름 투명 5m ===== -->
+  <article class="card" id="p6">
+    <a class="thumb" href="https://naver.me/x6JFQsjk" target="_blank" rel="noopener noreferrer sponsored" aria-label="6번 와룡물산 창문 단열필름 네이버에서 보기">
+      <img src="img/condensation-film.jpg" width="760" height="760" alt="와룡물산 창문 단열필름 투명 5m 롤" loading="lazy" decoding="async">
+      <span class="pnum"><b>6</b><i>번</i></span>
+      <span class="badge">10% 할인</span>
+    </a>
+    <div class="body">
+      <p class="kicker">창문이 차가워서 물이 맺힐 때</p>
+      <h3 class="pname">
+        <span class="tn">6번</span>와룡물산 창문 단열필름 투명 5m
+        <small>폭 1m × 길이 5m · 투명 · 국산(경기도 고양시)</small>
+      </h3>
+      <div class="price">
+        <span class="off">10%</span>
+        <span class="now">33,120원</span>
+        <span class="was">36,800원</span>
+        <span class="save">무료배송</span>
+      </div>
+      <div class="chips">
+        <span class="chip star">★ 4.65</span>
+        <span class="chip">리뷰 2,596</span>
+        <span class="chip">폭 1m × 5m</span>
+        <span class="chip">투명</span>
+        <span class="chip">4점 이상 93%</span>
+      </div>
+      <ul class="points">
+        <li>유리 표면 온도를 올려 <b>물이 맺히는 원인</b> 쪽을 다루는 제품입니다. 닦는 일을 줄이는 쪽입니다.</li>
+        <li>투명이라 채광과 조망이 그대로 남습니다. 5m면 창 3~4짝 분량입니다.</li>
+        <li>물을 넉넉히 뿌리고 헤라로 밀어 붙이는 방식 — 처음 하시면 30분~1시간 잡으세요. 컷팅 보조밀대가 함께 옵니다.</li>
+        <li>2개 이상 구매 시 수량만큼 2,000원 할인됩니다.</li>
+      </ul>
+      <div class="btns">
+        <a class="cta price2" href="https://naver.me/x6JFQsjk" target="_blank" rel="noopener noreferrer sponsored">
+          <span>네이버에서 보기</span><span class="pl">33,120원 · 무료배송</span>
+        </a>
+      </div>
+      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
   <div class="sechead">
     <h2>이번 주 특가 더 보기</h2>
-    <span class="cnt">5개 상품</span>
+    <span class="cnt">5개 · 1~5번</span>
   </div>
 
+  <!-- ===== 5. 꿀템공장 끼우는 문풍지 ===== -->
+  <article class="card" id="p5">
+    <a class="thumb" href="https://naver.me/xfb7KSdq" target="_blank" rel="noopener noreferrer sponsored" aria-label="5번 꿀템공장 끼우는 문풍지 네이버에서 보기">
+      <img src="img/doorstrip.jpg" width="760" height="760" alt="꿀템공장 끼우는 문풍지를 창틀에 끼우는 모습" loading="lazy" decoding="async">
+      <span class="pnum"><b>5</b><i>번</i></span>
+      <span class="badge">33% 할인</span>
+    </a>
+    <div class="body">
+      <p class="kicker">문틈 바람 막기</p>
+      <h3 class="pname">
+        <span class="tn">5번</span>꿀템공장 끼우는 문풍지
+        <small>두께 3mm · 길이 10m · 끼우는 방식</small>
+      </h3>
+      <div class="price">
+        <span class="now">5,900원</span>
+        <span class="save">쿠폰 적용 시 5,800원</span>
+      </div>
+      <div class="chips">
+        <span class="chip star">★ 4.63</span>
+        <span class="chip">리뷰 309</span>
+        <span class="chip">두께 3mm</span>
+        <span class="chip">길이 10m</span>
+      </div>
+      <ul class="points">
+        <li>문틈에 끼우기만 하는 방식이라 접착제 자국이 남지 않습니다.</li>
+        <li>3mm 두께라 문이 닫힐 때 걸리적거림이 적습니다.</li>
+        <li>10m 한 롤로 창문·문 여러 곳에 쓸 수 있습니다.</li>
+        <li>배송비 3,000원이 따로 붙습니다 — 필요한 곳이 많다면 2개 이상 함께 사는 편이 낫습니다.</li>
+      </ul>
+      <div class="btns">
+        <a class="cta price2" href="https://naver.me/xfb7KSdq" target="_blank" rel="noopener noreferrer sponsored">
+          <span>네이버에서 보기</span><span class="pl">5,900원 · 배송비 3,000원 별도</span>
+        </a>
+      </div>
+      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
+    </div>
+  </article>
+
   <!-- ===== 4. 밀스턴 PEVA 북극방풍비닐 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://link.coupang.com/a/i2s6w9rYjc" target="_blank" rel="noopener noreferrer sponsored" aria-label="밀스턴 PEVA 북극방풍비닐 쿠팡에서 보기">
-      <img src="img/windbreak.jpg" width="760" height="760" alt="밀스턴 PEVA 북극방풍비닐을 창문에 붙이는 모습" loading="eager" decoding="async">
-      <span class="badge"><span>44%</span> 할인</span>
-      <span class="rank">6</span>
+  <article class="card" id="p4">
+    <a class="thumb" href="https://link.coupang.com/a/i2s6w9rYjc" target="_blank" rel="noopener noreferrer sponsored" aria-label="4번 밀스턴 PEVA 북극방풍비닐 쿠팡에서 보기">
+      <img src="img/windbreak.jpg" width="760" height="760" alt="밀스턴 PEVA 북극방풍비닐을 창문에 붙이는 모습" loading="lazy" decoding="async">
+      <span class="pnum"><b>4</b><i>번</i></span>
+      <span class="badge">44% 할인</span>
     </a>
     <div class="body">
       <p class="kicker">겨울 창문 외풍 차단</p>
       <h3 class="pname">
-        밀스턴 PEVA 북극방풍비닐
+        <span class="tn">4번</span>밀스턴 PEVA 북극방풍비닐
         <small>1.8 × 1.8m · 벨크로식 · EVA 0.16mm</small>
       </h3>
       <div class="price">
@@ -447,58 +604,21 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">가격·재고는 결제 화면에서 확인해 주세요</span>
-    </div>
-  </article>
-
-  <!-- ===== 2. 꿀템공장 끼우는 문풍지 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://naver.me/xfb7KSdq" target="_blank" rel="noopener noreferrer sponsored" aria-label="꿀템공장 끼우는 문풍지 네이버에서 보기">
-      <img src="img/doorstrip.jpg" width="760" height="760" alt="꿀템공장 끼우는 문풍지를 창틀에 끼우는 모습" loading="lazy" decoding="async">
-      <span class="badge">33% 할인</span>
-      <span class="rank">7</span>
-    </a>
-    <div class="body">
-      <p class="kicker">문틈 바람 막기</p>
-      <h3 class="pname">
-        꿀템공장 끼우는 문풍지
-        <small>두께 3mm · 길이 10m · 끼우는 방식</small>
-      </h3>
-      <div class="price">
-        <span class="now">5,900원</span>
-        <span class="save">쿠폰 적용 시 5,800원</span>
-      </div>
-      <div class="chips">
-        <span class="chip star">★ 4.63</span>
-        <span class="chip">리뷰 309</span>
-        <span class="chip">두께 3mm</span>
-        <span class="chip">길이 10m</span>
-      </div>
-      <ul class="points">
-        <li>문틈에 끼우기만 하는 방식이라 접착제 자국이 남지 않습니다.</li>
-        <li>3mm 두께라 문이 닫힐 때 걸리적거림이 적습니다.</li>
-        <li>10m 한 롤로 창문·문 여러 곳에 쓸 수 있습니다.</li>
-        <li>배송비 3,000원이 따로 붙습니다 — 필요한 곳이 많다면 2개 이상 함께 사는 편이 낫습니다.</li>
-      </ul>
-      <div class="btns">
-        <a class="cta price2" href="https://naver.me/xfb7KSdq" target="_blank" rel="noopener noreferrer sponsored">
-          <span>네이버에서 보기</span><span class="pl">5,900원 · 배송비 3,000원 별도</span>
-        </a>
-      </div>
-      <span class="under">이 상품은 네이버에서만 판매 중입니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
   <!-- ===== 3. 락앤락 대용량 텀블러 순수킹 1.2L ===== -->
-  <article class="card">
-    <a class="thumb" href="https://link.coupang.com/a/i19zjRP3iS" target="_blank" rel="noopener noreferrer sponsored" aria-label="락앤락 대용량 텀블러 쿠팡에서 보기">
+  <article class="card" id="p3">
+    <a class="thumb" href="https://link.coupang.com/a/i19zjRP3iS" target="_blank" rel="noopener noreferrer sponsored" aria-label="3번 락앤락 대용량 텀블러 쿠팡에서 보기">
       <img src="img/tumbler.jpg" width="760" height="589" alt="락앤락 대용량 텀블러 순수킹 1.2L" loading="lazy" decoding="async">
+      <span class="pnum"><b>3</b><i>번</i></span>
       <span class="badge">21% 할인</span>
-      <span class="rank">8</span>
     </a>
     <div class="body">
       <p class="kicker">하루 물 한 통</p>
       <h3 class="pname">
-        락앤락 대용량 텀블러 순수킹 1.2L
+        <span class="tn">3번</span>락앤락 대용량 텀블러 순수킹 1.2L
         <small>손잡이 · 차망 포함 · 1.2L</small>
       </h3>
       <div class="price">
@@ -526,20 +646,21 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">가격·재고는 결제 화면에서 확인해 주세요</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
-  <!-- ===== 4. 이지유 크리스마스 어드벤트 캘린더 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://link.coupang.com/a/i032gplRoy" target="_blank" rel="noopener noreferrer sponsored" aria-label="이지유 크리스마스 어드벤트 캘린더 쿠팡에서 보기">
+  <!-- ===== 2. 이지유 크리스마스 어드벤트 캘린더 ===== -->
+  <article class="card" id="p2">
+    <a class="thumb" href="https://link.coupang.com/a/i032gplRoy" target="_blank" rel="noopener noreferrer sponsored" aria-label="2번 이지유 크리스마스 어드벤트 캘린더 쿠팡에서 보기">
       <img src="img/advent.jpg" width="760" height="760" alt="이지유 크리스마스 어드벤트 캘린더 기프트 박스" loading="lazy" decoding="async">
+      <span class="pnum"><b>2</b><i>번</i></span>
       <span class="badge alt">12월 카운트다운</span>
-      <span class="rank">9</span>
     </a>
     <div class="body">
       <p class="kicker">12월 1일부터 하루 하나</p>
       <h3 class="pname">
-        이지유 크리스마스 어드벤트 캘린더
+        <span class="tn">2번</span>이지유 크리스마스 어드벤트 캘린더
         <small>DIY 기프트 박스 · 1~24번 미니박스 24개</small>
       </h3>
       <div class="price">
@@ -568,20 +689,21 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">도착일은 주문 시점에 따라 달라집니다</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
-  <!-- ===== 5. 런치버스 전기가열 보온도시락 ===== -->
-  <article class="card">
-    <a class="thumb" href="https://link.coupang.com/a/i0ylJTAj7Y" target="_blank" rel="noopener noreferrer sponsored" aria-label="런치버스 전기가열 보온도시락 쿠팡에서 보기">
+  <!-- ===== 1. 런치버스 전기가열 보온도시락 ===== -->
+  <article class="card" id="p1">
+    <a class="thumb" href="https://link.coupang.com/a/i0ylJTAj7Y" target="_blank" rel="noopener noreferrer sponsored" aria-label="1번 런치버스 전기가열 보온도시락 쿠팡에서 보기">
       <img src="img/lunchbox.jpg" width="760" height="760" alt="런치버스 전기가열 보온 도시락" loading="lazy" decoding="async">
+      <span class="pnum"><b>1</b><i>번</i></span>
       <span class="badge alt">전기 가열</span>
-      <span class="rank">10</span>
     </a>
     <div class="body">
       <p class="kicker">따뜻한 점심</p>
       <h3 class="pname">
-        런치버스 전기가열 보온도시락
+        <span class="tn">1번</span>런치버스 전기가열 보온도시락
         <small>600ml · 304 스테인리스 · USB 5V 3A</small>
       </h3>
       <div class="price">
@@ -610,11 +732,13 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
         </a>
       </div>
       <span class="under">가격·재고는 결제 화면에서 확인해 주세요</span>
+      <a class="toplink" href="#jumptop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 번호표로 올라가기</a>
     </div>
   </article>
 
   <div class="notice">
-    <strong>누르기 전에 한 가지만 확인해 주세요</strong>
+    <strong>번호표 사용법 · 누르기 전에 한 가지만</strong>
+    <p><b>번호는 상품이 올라온 순서대로 고정</b>됩니다. 1번이 가장 먼저 올린 상품이고, 새 상품이 올라오면 그다음 번호를 받아 맨 위에 붙습니다. 그래서 영상에서 말한 “8번”은 다음 주에도 계속 8번입니다.</p>
     <p>가격·재고·배송 조건은 시간이 지나면 달라질 수 있어요. 결제 화면에서 최종 금액을 꼭 확인해 주세요. 쿠팡 상품은 로켓배송 여부에 따라 도착일이 달라지고, 네이버 상품은 쿠폰 적용 여부에 따라 결제 금액이 달라집니다. 결로·곰팡이는 환기와 물기 제거가 먼저이고, 위 제품들은 그다음을 돕는 보조 수단입니다.</p>
   </div>
 
@@ -623,7 +747,7 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
       <b>대가성 안내</b><br>
       이 페이지의 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다. 상품 가격에는 영향을 주지 않습니다.
     </div>
-    <div class="copy">살림픽 · 오늘의 특가 모음 · 2026. 11. 28</div>
+    <div class="copy">살림픽 · 오늘의 특가 모음 · 2026. 11. 29 (11종)</div>
   </footer>
 
 </div>
