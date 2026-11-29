@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>360px 미리보기</title>
+<style>
+  html,body{margin:0;padding:0;background:#1b1b1b}
+  #f{display:block;width:360px;height:1000px;border:0;margin:0 auto;background:#FCF7EC}
+</style>
+</head>
+<body>
+<iframe id="f" src="./deals/?v=shot360" scrolling="no" title="deals 360px"></iframe>
+<script>
+  var f = document.getElementById('f');
+  f.addEventListener('load', function(){
+    try{
+      var d = f.contentDocument;
+      f.style.height = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight) + 'px';
+    }catch(e){}
+  });
+</script>
+</body>
+</html>
