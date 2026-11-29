@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# 네이버 검색 로봇(Yeti)도 위 규칙을 따릅니다.
+User-agent: Yeti
+Allow: /
+Crawl-delay: 1
+
+Sitemap: https://woojinki74-oss.github.io/sitemap.xml
