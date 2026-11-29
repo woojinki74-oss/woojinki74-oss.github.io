@@ -90,6 +90,36 @@ a{color:var(--green-d);text-decoration:none}
 }
 .jchip:active{transform:scale(.95);background:var(--green-l);border-color:#BFE2C8;color:var(--green-d)}
 
+/* ---------- follow banner (top) ---------- */
+.follow{
+  margin:12px 0 0;padding:12px 12px 11px;
+  background:linear-gradient(155deg,#FFFFFF 0%,#FAFDF7 100%);
+  border:1.5px solid #DDEBD7;border-radius:18px;box-shadow:var(--sh2);
+}
+.follow .fhead{display:flex;align-items:center;gap:9px;min-width:0}
+.follow .fbell{
+  flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(150deg,#EAF7EC,#D8EEDD);border:1.5px solid #CBE6D2;
+}
+.follow .fbell svg{width:17px;height:17px;display:block;color:var(--green-d)}
+.follow .ftx{min-width:0}
+.follow .ftx h2{margin:0;font-size:13.5px;font-weight:800;line-height:1.3;letter-spacing:-.4px;color:#2E3A2F}
+.follow .ftx p{margin:2px 0 0;font-size:11.5px;line-height:1.45;font-weight:600;color:var(--ink2)}
+.follow .fbtns{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}
+.fbtn{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  min-height:44px;border-radius:12px;padding:0 8px;
+  font-size:12.5px;font-weight:800;letter-spacing:-.4px;line-height:1.2;
+  color:#fff;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.fbtn svg{width:15px;height:15px;flex:none;display:block}
+.fbtn.yt{background:linear-gradient(160deg,#FF4747,#D7261B);box-shadow:0 5px 12px rgba(199,38,27,.22)}
+.fbtn.blog{background:linear-gradient(160deg,#46AF66,#2C7C46);box-shadow:0 5px 12px rgba(44,124,70,.22)}
+.fbtn:active{transform:translateY(1px);box-shadow:none}
+.follow .fnote{display:block;margin-top:8px;text-align:center;font-size:10.5px;font-weight:600;color:var(--ink3);line-height:1.45}
+
 /* ---------- disclosure (top) ---------- */
 .ad-note{
   display:flex;gap:8px;align-items:flex-start;
@@ -201,6 +231,12 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   .pnum b{font-size:24px}
   .pnum{padding:5px 10px 6px}
   .jchip{min-width:42px;font-size:12.5px}
+  .follow{padding:11px 10px 10px}
+  .follow .ftx h2{font-size:12.8px}
+  .follow .ftx p{font-size:11px}
+  .follow .fbtns{gap:6px}
+  .fbtn{font-size:11.5px;min-height:42px;padding:0 6px;gap:4px}
+  .fbtn svg{width:13px;height:13px}
 }
 </style>
 </head>
@@ -238,6 +274,30 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
       </div>
     </div>
   </nav>
+
+  <!-- ===== 매주 특가 알림 받기 (단골 유도) ===== -->
+  <section class="follow" aria-labelledby="followTitle">
+    <div class="fhead">
+      <span class="fbell" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 6-3 7-3 7h18s-3-1-3-7"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg>
+      </span>
+      <div class="ftx">
+        <h2 id="followTitle">매주 특가 알림 받기</h2>
+        <p>새 특가가 올라오면 바로 보이게 해드려요</p>
+      </div>
+    </div>
+    <div class="fbtns">
+      <a class="fbtn yt" href="https://www.youtube.com/@woojinki74?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="유튜브 채널 구독하기 (새 탭)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M23 12s0-3.6-.46-5.33a2.98 2.98 0 0 0-2.1-2.1C18.7 4.1 12 4.1 12 4.1s-6.7 0-8.44.47a2.98 2.98 0 0 0-2.1 2.1C1 8.4 1 12 1 12s0 3.6.46 5.33c.25.94 1 1.68 2.1 2.1C5.3 19.9 12 19.9 12 19.9s6.7 0 8.44-.47c1.1-.42 1.85-1.16 2.1-2.1C23 15.6 23 12 23 12ZM9.8 15.4V8.6L15.7 12l-5.9 3.4Z"/></svg>
+        <span>유튜브 구독</span>
+      </a>
+      <a class="fbtn blog" href="https://blog.naver.com/woojinki" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그 이웃 추가하기 (새 탭)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>
+        <span>블로그 이웃 추가</span>
+      </a>
+    </div>
+    <span class="fnote">구독·이웃 추가는 무료 · 언제든 해지할 수 있어요</span>
+  </section>
 
   <div class="ad-note">
     <span class="tag">광고</span>
