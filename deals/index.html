@@ -180,7 +180,7 @@ a{color:var(--green-d);text-decoration:none}
 .body{padding:15px 16px 17px}
 .kicker{margin:0 0 5px;font-size:11.5px;font-weight:800;color:var(--green-d);letter-spacing:-.1px}
 .pname{margin:0;font-size:17px;line-height:1.4;font-weight:800;letter-spacing:-.5px;color:#2C342C}
-.pname .tn{
+.pname .tn,.hot-name .tn{
   display:inline-block;vertical-align:2px;margin-right:6px;
   font-size:12.5px;font-weight:800;letter-spacing:0;
   color:#fff;background:linear-gradient(140deg,#46AF66,#2C7C46);
@@ -219,6 +219,33 @@ a{color:var(--green-d);text-decoration:none}
 .cta .pl{font-size:10.5px;font-weight:700;opacity:.9}
 .under{display:block;margin-top:9px;text-align:center;font-size:11px;color:var(--ink3);font-weight:600;line-height:1.5}
 .toplink{display:block;margin-top:8px;text-align:center;font-size:11px;font-weight:700;color:#9C9483}
+
+/* ---------- number anchor (#14) ---------- */
+.panchor{display:block;height:0;overflow:hidden;scroll-margin-top:64px}
+.card:target{border-color:#BFE2C8;box-shadow:0 12px 30px rgba(63,164,95,.20)}
+
+/* ---------- hot: 오늘 방금 뜬 특가 ---------- */
+.hot{
+  margin:12px 0 0;padding:12px 12px 14px;
+  background:linear-gradient(168deg,#FFF7E9 0%,#FFFFFF 46%,#F3FBF3 100%);
+  border:2px solid #F2C46F;border-radius:24px;
+  box-shadow:0 12px 28px rgba(203,141,32,.15);
+}
+.hot-top{display:flex;align-items:center;gap:7px;padding:1px 2px 10px}
+.hot-top .fire{font-size:18px;line-height:1}
+.hot-top h2{margin:0;font-size:15.5px;font-weight:900;letter-spacing:-.5px;color:#8A4B12}
+.hot-top .new{margin-left:auto;flex:none;font-size:10px;font-weight:900;letter-spacing:.6px;color:#fff;background:linear-gradient(140deg,#F0603F,#D8402A);border-radius:7px;padding:3px 7px}
+.hot-thumb{position:relative;display:block;aspect-ratio:4/3;background:#fff;border:1.5px solid #F7E8CC;border-radius:16px;overflow:hidden}
+.hot-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.hot-body{padding:13px 2px 0}
+.hot-name{margin:0;font-size:18px;line-height:1.38;font-weight:800;letter-spacing:-.6px;color:#2C342C}
+.hot-name small{display:block;margin-top:5px;font-size:12.5px;font-weight:600;color:var(--ink3);letter-spacing:0}
+.hot .price{margin-top:10px}
+.hot .btns{margin-top:14px;gap:9px}
+.hot .cta{min-height:62px;font-size:17px;border-radius:16px}
+.hot .cta .pl{font-size:11.5px;font-weight:800}
+.hot-detail{display:block;margin-top:10px;text-align:center;font-size:12px;font-weight:800;color:var(--green-d)}
+.hot-disc{display:block;margin-top:9px;text-align:center;font-size:10.5px;line-height:1.5;font-weight:600;color:var(--ink3)}
 
 /* ---------- notes ---------- */
 .notice{
@@ -264,7 +291,7 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
       <span>살림픽</span>
     </div>
     <h1>오늘의 <em>특가</em> 모음</h1>
-    <p>영상에서 <b>“프로필 링크 ○번”</b> 하고 말한 번호 그대로예요.<br>위 번호표를 누르면 그 상품으로 바로 내려갑니다.</p>
+    <p>영상에서 <b>“프로필 링크 ○번”</b> 하고 말한 번호 그대로예요.<br>위 번호표를 누르거나 주소 끝에 <b>#14</b>처럼 번호를 붙이면 그 상품으로 바로 내려갑니다.</p>
     <div class="meta">2026. 11. 30 기준 · 총 14종 · 매일 업데이트</div>
   </header>
 
@@ -273,20 +300,20 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
     <div class="jrow">
       <span class="jlab" aria-hidden="true">최신</span>
       <div class="jscroll">
-        <a class="jchip" href="#p14">14번</a>
-        <a class="jchip" href="#p13">13번</a>
-        <a class="jchip" href="#p12">12번</a>
-        <a class="jchip" href="#p11">11번</a>
-        <a class="jchip" href="#p10">10번</a>
-        <a class="jchip" href="#p9">9번</a>
-        <a class="jchip" href="#p8">8번</a>
-        <a class="jchip" href="#p7">7번</a>
-        <a class="jchip" href="#p6">6번</a>
-        <a class="jchip" href="#p5">5번</a>
-        <a class="jchip" href="#p4">4번</a>
-        <a class="jchip" href="#p3">3번</a>
-        <a class="jchip" href="#p2">2번</a>
-        <a class="jchip" href="#p1">1번</a>
+        <a class="jchip" href="#14">14번</a>
+        <a class="jchip" href="#13">13번</a>
+        <a class="jchip" href="#12">12번</a>
+        <a class="jchip" href="#11">11번</a>
+        <a class="jchip" href="#10">10번</a>
+        <a class="jchip" href="#9">9번</a>
+        <a class="jchip" href="#8">8번</a>
+        <a class="jchip" href="#7">7번</a>
+        <a class="jchip" href="#6">6번</a>
+        <a class="jchip" href="#5">5번</a>
+        <a class="jchip" href="#4">4번</a>
+        <a class="jchip" href="#3">3번</a>
+        <a class="jchip" href="#2">2번</a>
+        <a class="jchip" href="#1">1번</a>
       </div>
     </div>
   </nav>
@@ -315,6 +342,42 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
     <span class="fnote">구독·이웃 추가는 무료 · 언제든 해지할 수 있어요</span>
   </section>
 
+  <!-- ===== HOT: 오늘 방금 뜬 특가 (add_deals_item.py 가 새 상품으로 자동 교체) ===== -->
+  <section class="hot" aria-labelledby="hotTitle">
+    <div class="hot-top">
+      <span class="fire" aria-hidden="true">🔥</span>
+      <h2 id="hotTitle">오늘 방금 뜬 특가</h2>
+      <span class="new">NEW</span>
+    </div>
+    <a class="hot-thumb" href="https://naver.me/FwGLwZUK" target="_blank" rel="noopener noreferrer sponsored" aria-label="14번 뜨숨 1인용 전기매트 싱글 네이버에서 보기">
+      <img src="img/ttsum-mat.png" width="760" height="760" alt="차콜 색 탄소매트 위에서 쉬는 모습" loading="eager" decoding="async">
+      <span class="pnum"><b>14</b><i>번</i></span>
+      <span class="badge">49% 할인</span>
+    </a>
+    <div class="hot-body">
+      <h3 class="hot-name"><span class="tn">14번</span>뜨숨 1인용 전기매트 싱글 전기장판 캠핑 탄소매트 카본 전기요 차콜
+        <small>1인용 · 100×180cm · 101W · 9단 온도 · 15시간 자동 꺼짐</small>
+      </h3>
+      <div class="price">
+        <span class="off">49%</span>
+        <span class="now">49,800원</span>
+        <span class="was">99,000원</span>
+        <span class="save">무료배송</span>
+      </div>
+      <div class="btns">
+        <a class="cta price2" href="https://naver.me/FwGLwZUK" target="_blank" rel="noopener noreferrer sponsored">
+          <span>네이버 최저가</span><span class="pl">49,800원 · 무료배송</span>
+        </a>
+        <a class="cta coupang price2" href="https://link.coupang.com/a/i5re4TUC4G" target="_blank" rel="noopener noreferrer sponsored">
+          <span>쿠팡 최저가</span><span class="pl">49,800원 · 무료배송</span>
+        </a>
+      </div>
+      <a class="hot-detail" href="#14">14번 카드에서 자세히 보기 ↓</a>
+      <span class="hot-disc">광고 · 이 링크로 구매하면 쿠팡 파트너스·네이버 쇼핑 커넥트 수수료를 받습니다. 결제 금액은 달라지지 않아요.</span>
+    </div>
+  </section>
+  <!-- ===== /HOT ===== -->
+
   <div class="ad-note">
     <span class="tag">광고</span>
     <span><b>이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 일정액의 수수료를 제공받습니다.</b> 구매 가격은 달라지지 않습니다.</span>
@@ -326,7 +389,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </div>
 
   <!-- ===== 14. 뜨숨 1인용 전기매트 싱글 전기장판 캠핑 탄소매트 카본 전기요 차콜 ===== -->
-  <article class="card" id="p14">
+  <article class="card" id="14">
+    <span class="panchor" id="p14" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/FwGLwZUK" target="_blank" rel="noopener noreferrer sponsored" aria-label="14번 뜨숨 1인용 전기매트 싱글 전기장판 캠핑 탄소매트 카본 전기요 차콜 네이버에서 보기">
       <img src="img/ttsum-mat.png" width="760" height="760" alt="차콜 색 탄소매트 위에서 쉬는 모습" loading="eager" decoding="async">
       <span class="pnum"><b>14</b><i>번</i></span>
@@ -370,7 +434,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 13. 바우아토 포켓쉴 보조배터리 20000mAh ===== -->
-  <article class="card" id="p13">
+  <article class="card" id="13">
+    <span class="panchor" id="p13" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/5c89ZobZ" target="_blank" rel="noopener noreferrer sponsored" aria-label="13번 바우아토 포켓쉴 보조배터리 20000mAh 네이버에서 보기">
       <img src="img/pocketshield-powerbank.png" width="760" height="760" alt="바우아토 포켓쉴 보조배터리 20000mAh 아이보리 색상, C타입·8핀 케이블 내장과 96% 잔량 표시" loading="eager" decoding="async">
       <span class="pnum"><b>13</b><i>번</i></span>
@@ -416,7 +481,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 12. 엣지홈 호텔 극세사 차렵이불 SS ===== -->
-  <article class="card" id="p12">
+  <article class="card" id="12">
+    <span class="panchor" id="p12" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/x6JF1FJg" target="_blank" rel="noopener noreferrer sponsored" aria-label="12번 엣지홈 호텔 극세사 차렵이불 SS 네이버에서 보기">
       <img src="img/edgehome-blanket.png" width="760" height="760" alt="엣지홈 호텔 극세사 차렵이불 SS 화이트 색상으로 침대에 깔린 모습" loading="eager" decoding="async">
       <span class="pnum"><b>12</b><i>번</i></span>
@@ -462,7 +528,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 11. 아이엘금고 가정용금고 미니 금고 iLS-3525 ===== -->
-  <article class="card" id="p11">
+  <article class="card" id="11">
+    <span class="panchor" id="p11" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/GhwF5AvD" target="_blank" rel="noopener noreferrer sponsored" aria-label="11번 아이엘금고 iLS-3525 가정용금고 네이버에서 보기">
       <img src="img/vault.jpg" width="1000" height="986" alt="아이엘금고 가정용 미니 금고 iLS-3525 버튼식 블랙" loading="eager" decoding="async">
       <span class="pnum"><b>11</b><i>번</i></span>
@@ -508,7 +575,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 10. 망고 26년형 필터없는 직수비데 MB-1704SC ===== -->
-  <article class="card" id="p10">
+  <article class="card" id="10">
+    <span class="panchor" id="p10" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/58q29gJa" target="_blank" rel="noopener noreferrer sponsored" aria-label="10번 망고 26년형 필터없는 직수비데 MB-1704SC 네이버에서 보기">
       <img src="img/bidet.jpg" width="760" height="760" alt="망고 26년형 필터없는 직수비데 MB-1704SC 제품 전면 모습" loading="eager" decoding="async">
       <span class="pnum"><b>10</b><i>번</i></span>
@@ -558,7 +626,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </div>
 
   <!-- ===== 9. 오라플 창문 흡착 몬스터 빨래건조대 4단 ===== -->
-  <article class="card" id="p9">
+  <article class="card" id="9">
+    <span class="panchor" id="p9" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/5CCGfCmI" target="_blank" rel="noopener noreferrer sponsored" aria-label="9번 오라플 창문 흡착 4단 빨래건조대 네이버에서 보기">
       <img src="img/olaple-laundry.jpg" width="760" height="760" alt="오라플 창문 흡착 몬스터 빨래건조대 4단을 창문에 붙여 이불을 널어 둔 모습" loading="eager" decoding="async">
       <span class="pnum"><b>9</b><i>번</i></span>
@@ -608,7 +677,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </div>
 
   <!-- ===== 8. 청정세상 바르는 곰팡이 제거제 500g ===== -->
-  <article class="card" id="p8">
+  <article class="card" id="8">
+    <span class="panchor" id="p8" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/5CCGDUhj" target="_blank" rel="noopener noreferrer sponsored" aria-label="8번 청정세상 바르는 곰팡이 제거제 네이버에서 보기">
       <img src="img/condensation-mold.jpg" width="760" height="760" alt="청정세상 바르는 곰팡이 제거제 500g과 붓" loading="lazy" decoding="async">
       <span class="pnum"><b>8</b><i>번</i></span>
@@ -650,7 +720,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 7. 생활공작소 대용량 제습제 520ml×24개 ===== -->
-  <article class="card" id="p7">
+  <article class="card" id="7">
+    <span class="panchor" id="p7" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/5Z1Wdfm6" target="_blank" rel="noopener noreferrer sponsored" aria-label="7번 생활공작소 대용량 제습제 네이버에서 보기">
       <img src="img/condensation-dehumid.jpg" width="760" height="760" alt="생활공작소 대용량 제습제 520ml 24개 구성" loading="lazy" decoding="async">
       <span class="pnum"><b>7</b><i>번</i></span>
@@ -692,7 +763,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 6. 와룡물산 창문 단열필름 투명 5m ===== -->
-  <article class="card" id="p6">
+  <article class="card" id="6">
+    <span class="panchor" id="p6" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/x6JFQsjk" target="_blank" rel="noopener noreferrer sponsored" aria-label="6번 와룡물산 창문 단열필름 네이버에서 보기">
       <img src="img/condensation-film.jpg" width="760" height="760" alt="와룡물산 창문 단열필름 투명 5m 롤" loading="lazy" decoding="async">
       <span class="pnum"><b>6</b><i>번</i></span>
@@ -739,7 +811,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </div>
 
   <!-- ===== 5. 꿀템공장 끼우는 문풍지 ===== -->
-  <article class="card" id="p5">
+  <article class="card" id="5">
+    <span class="panchor" id="p5" aria-hidden="true"></span>
     <a class="thumb" href="https://naver.me/xfb7KSdq" target="_blank" rel="noopener noreferrer sponsored" aria-label="5번 꿀템공장 끼우는 문풍지 네이버에서 보기">
       <img src="img/doorstrip.jpg" width="760" height="760" alt="꿀템공장 끼우는 문풍지를 창틀에 끼우는 모습" loading="lazy" decoding="async">
       <span class="pnum"><b>5</b><i>번</i></span>
@@ -778,7 +851,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 4. 밀스턴 PEVA 북극방풍비닐 ===== -->
-  <article class="card" id="p4">
+  <article class="card" id="4">
+    <span class="panchor" id="p4" aria-hidden="true"></span>
     <a class="thumb" href="https://link.coupang.com/a/i2s6w9rYjc" target="_blank" rel="noopener noreferrer sponsored" aria-label="4번 밀스턴 PEVA 북극방풍비닐 쿠팡에서 보기">
       <img src="img/windbreak.jpg" width="760" height="760" alt="밀스턴 PEVA 북극방풍비닐을 창문에 붙이는 모습" loading="lazy" decoding="async">
       <span class="pnum"><b>4</b><i>번</i></span>
@@ -821,7 +895,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 3. 락앤락 대용량 텀블러 순수킹 1.2L ===== -->
-  <article class="card" id="p3">
+  <article class="card" id="3">
+    <span class="panchor" id="p3" aria-hidden="true"></span>
     <a class="thumb" href="https://link.coupang.com/a/i19zjRP3iS" target="_blank" rel="noopener noreferrer sponsored" aria-label="3번 락앤락 대용량 텀블러 쿠팡에서 보기">
       <img src="img/tumbler.jpg" width="760" height="589" alt="락앤락 대용량 텀블러 순수킹 1.2L" loading="lazy" decoding="async">
       <span class="pnum"><b>3</b><i>번</i></span>
@@ -863,7 +938,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 2. 이지유 크리스마스 어드벤트 캘린더 ===== -->
-  <article class="card" id="p2">
+  <article class="card" id="2">
+    <span class="panchor" id="p2" aria-hidden="true"></span>
     <a class="thumb" href="https://link.coupang.com/a/i032gplRoy" target="_blank" rel="noopener noreferrer sponsored" aria-label="2번 이지유 크리스마스 어드벤트 캘린더 쿠팡에서 보기">
       <img src="img/advent.jpg" width="760" height="760" alt="이지유 크리스마스 어드벤트 캘린더 기프트 박스" loading="lazy" decoding="async">
       <span class="pnum"><b>2</b><i>번</i></span>
@@ -906,7 +982,8 @@ footer{margin-top:16px;padding:0 2px;text-align:center}
   </article>
 
   <!-- ===== 1. 런치버스 전기가열 보온도시락 ===== -->
-  <article class="card" id="p1">
+  <article class="card" id="1">
+    <span class="panchor" id="p1" aria-hidden="true"></span>
     <a class="thumb" href="https://link.coupang.com/a/i0ylJTAj7Y" target="_blank" rel="noopener noreferrer sponsored" aria-label="1번 런치버스 전기가열 보온도시락 쿠팡에서 보기">
       <img src="img/lunchbox.jpg" width="760" height="760" alt="런치버스 전기가열 보온 도시락" loading="lazy" decoding="async">
       <span class="pnum"><b>1</b><i>번</i></span>
